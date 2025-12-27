@@ -1,0 +1,11 @@
+# Model/provider settings (example keys; values are illustrative).
+# llm:
+#   provider: "local_or_remote"
+#   model: "gpt-4.1-mini"
+#   timeout_seconds: 60
+# embeddings:
+#   provider: "local_or_remote"
+#   model: "text-embedding-3-small"
+#   dimensions: 1536
+
+

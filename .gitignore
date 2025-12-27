@@ -1,0 +1,35 @@
+# Python caches / artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data stores (do not commit)
+data/vector_db/
+data/metadata.db
+*.db
+
+# Logs
+*.log
+
+

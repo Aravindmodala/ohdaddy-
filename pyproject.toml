@@ -1,0 +1,15 @@
+# Minimal project metadata placeholder (Python 3.11+).
+
+[project]
+name = "desktop-ai-assistant"
+version = "0.0.0"
+description = "Desktop Agentic AI Personal Assistant scaffold (no logic yet)."
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+

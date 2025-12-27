@@ -1,0 +1,9 @@
+# OS-safe paths and storage locations (example keys; values are illustrative).
+# paths:
+#   data_dir: "./data"
+#   vector_db_dir: "./data/vector_db"
+#   metadata_db_path: "./data/metadata.db"
+#   allowed_roots: []
+#   ignore_file: ".assistantignore"
+
+
